@@ -478,7 +478,7 @@ const isActive = (path: string) => {
               <div className="proof-line" />
 
               <a
-                href="https://www.fiverr.com/s/Q7lmbPR"
+                href="https://www.fiverr.com/specialeditor"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="proof-badge freelance-badge"
@@ -1044,7 +1044,7 @@ const isActive = (path: string) => {
             ================================================= */}
 
             <a
-              href="https://www.fiverr.com/s/Q7lmbPR"
+              href="https://www.fiverr.com/specialeditor"
               target="_blank"
               rel="noopener noreferrer"
               className="freelance-badge"

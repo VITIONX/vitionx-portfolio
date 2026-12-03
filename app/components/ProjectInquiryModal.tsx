@@ -347,7 +347,7 @@ export default function ProjectInquiryModal({ isOpen, onClose }: Props) {
           <div className="project-form-links">
             <p>Prefer to connect directly?</p>
             <div className="contact-socials" aria-label="VITIONX social media and freelance profile links">
-              <a href="https://www.fiverr.com/s/Q7lmbPR" target="_blank" rel="noopener noreferrer" className="freelance-badge" aria-label="Visit VITIONX on Fiverr" title="Fiverr">
+              <a href="https://www.fiverr.com/specialeditor" target="_blank" rel="noopener noreferrer" className="freelance-badge" aria-label="Visit VITIONX on Fiverr" title="Fiverr">
                 <img src="/icons/fiverr.svg" alt="Fiverr" />
               </a>
               <a href="https://www.upwork.com/freelancers/~01ef8afa2de340406e?mp_source=share" target="_blank" rel="noopener noreferrer" className="freelance-badge" aria-label="Visit VITIONX on Upwork" title="Upwork">
